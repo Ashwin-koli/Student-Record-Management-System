@@ -1,0 +1,132 @@
+MCA-415 PYTHON PROGRAMMING
+MINI PROJECT REPORT
+
+PROJECT TITLE
+STUDENT RECORD MANAGEMENT SYSTEM
+
+Submitted to:
+Kavayitri Bahinabai Chaudhari North Maharashtra University, Jalgaon
+Faculty of Science and Technology
+Master of Computer Applications
+
+1. INTRODUCTION
+The Student Record Management System is a Python desktop application designed to maintain basic student information. It provides a graphical interface through which a user can add, view, search, update, and delete student records. The application stores records in an SQLite database and supports CSV import and export.
+
+2. PROBLEM STATEMENT
+Maintaining student information manually can be time-consuming. Searching and updating paper records may also lead to errors. This project provides a simple computerized method to manage student details.
+
+3. OBJECTIVES
+- To understand Python programming concepts.
+- To apply classes, objects, functions, and methods.
+- To use Python lists, tuples, dictionaries, and strings.
+- To perform file handling and regular-expression validation.
+- To create a GUI using Tkinter.
+- To connect Python with an SQLite database.
+- To execute SQL operations for managing records.
+
+4. SCOPE
+The project manages basic student details such as roll number, name, course, semester, phone number, and email address. It is intended as a small academic mini project. It is not a complete university ERP or admission system.
+
+5. SOFTWARE REQUIREMENTS
+- Operating System: Windows / Linux / macOS
+- Programming Language: Python 3
+- GUI Toolkit: Tkinter
+- Database: SQLite
+- Editor: IDLE / VS Code / PyCharm
+
+6. HARDWARE REQUIREMENTS
+- Computer or laptop
+- Minimum 2 GB RAM recommended
+- Keyboard and mouse
+- Sufficient free disk space
+
+7. MODULES
+7.1 Student Entry: Accepts student information through GUI fields.
+7.2 Validation: Checks required fields, roll number, phone number, and email using regular expressions.
+7.3 Database: Creates and manages the students table in SQLite.
+7.4 Search: Searches records by roll number, name, course, semester, phone, or email.
+7.5 Update and Delete: Changes or removes the selected record.
+7.6 File Handling: Imports and exports student records using CSV files.
+
+8. DATABASE DESIGN
+Table: students
+- roll_no: TEXT, Primary Key
+- name: TEXT, Not Null
+- course: TEXT, Not Null
+- semester: TEXT, Not Null
+- phone: TEXT, Not Null
+- email: TEXT, Not Null
+
+9. ALGORITHMS
+Add Student:
+1. Start.
+2. Read student details from the GUI.
+3. Check that all fields are filled.
+4. Validate roll number, name, phone, and email.
+5. Execute SQL INSERT.
+6. Display success message and refresh the table.
+7. Stop.
+
+Search Student:
+1. Start.
+2. Read search text.
+3. Execute SQL SELECT using LIKE conditions.
+4. Display matching rows in the table.
+5. Stop.
+
+Update Student:
+1. Select a row from the table.
+2. Read the edited values.
+3. Validate the values.
+4. Execute SQL UPDATE for the selected roll number.
+5. Refresh the table.
+6. Stop.
+
+Delete Student:
+1. Select a row.
+2. Ask the user for confirmation.
+3. Execute SQL DELETE.
+4. Refresh the table.
+5. Stop.
+
+10. TEST CASES
+| Test | Input / Action | Expected result |
+|---|---|---|
+| Add valid record | Complete valid details | Record is saved |
+| Duplicate roll number | Add an existing roll number | Duplicate warning |
+| Invalid phone | Enter fewer or more than 10 digits | Validation warning |
+| Invalid email | Enter an invalid email format | Validation warning |
+| Search | Enter part of a student's name | Matching records appear |
+| Update | Edit selected student's course | Record is updated |
+| Delete | Confirm deletion | Record is removed |
+| Export | Click Export CSV | CSV file is created |
+| Import | Select a valid CSV file | Records are imported |
+
+11. ADVANTAGES
+- Easy to use.
+- Records are stored permanently.
+- Search and update are quick.
+- CSV import and export are available.
+- Demonstrates multiple Python syllabus topics.
+
+12. LIMITATIONS
+- The project is designed for a single local user.
+- It does not include login or role-based access.
+- It does not provide online or cloud access.
+- CSV import expects six columns in the specified order.
+
+13. FUTURE ENHANCEMENTS
+- Add login and administrator roles.
+- Add attendance and marks modules.
+- Add PDF report generation.
+- Add a web-based version with multi-user access.
+
+14. CONCLUSION
+The Student Record Management System successfully demonstrates the use of Python fundamentals, object-oriented programming, data structures, file handling, regular expressions, exception handling, Tkinter GUI programming, and SQLite database connectivity. It is suitable as a basic MCA-415 Python Programming mini project.
+
+15. REFERENCES
+- Allen B. Downey, Think Python, O'Reilly.
+- T. Hall and J. P. Stacey, Python 3 for Absolute Beginners, Apress.
+- Python documentation: https://docs.python.org/3/
+- Tkinter documentation: https://docs.python.org/3/library/tkinter.html
+- SQLite documentation: https://www.sqlite.org/docs.html
